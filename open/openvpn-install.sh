@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# https://github.com/867897/openvpn-install
+# https://github.com/867897/open/openvpn-install
 #
 # 
 
